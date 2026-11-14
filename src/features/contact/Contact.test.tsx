@@ -61,7 +61,7 @@ describe('Contact', () => {
     await user.click(screen.getByRole('button', { name: 'Copiar e-mail' }))
 
     expect(writeText).toHaveBeenCalledWith('contato@brunoisaac.dev')
-    expect(await screen.findByText('E-mail copiado!')).toBeInTheDocument()
+    expect(await screen.findByText('E-mail copiado')).toBeInTheDocument()
   })
 
   it('reports when copying fails', async () => {

@@ -1,6 +1,5 @@
 import { useI18n } from '../../core/i18n/useI18n'
 import { Section, SectionHeading } from '../../shared/components/Section'
-import { Reveal } from '../../shared/motion/Reveal'
 import styles from './About.module.css'
 
 export function About() {
@@ -11,7 +10,7 @@ export function About() {
       <SectionHeading section="about" title={t.about.title} />
 
       <div className={styles.layout}>
-        <Reveal className={styles.photoFrame}>
+        <div className={styles.photoFrame}>
           <picture>
             <source srcSet="/img/bruno.webp" type="image/webp" />
             <img
@@ -24,20 +23,20 @@ export function About() {
               decoding="async"
             />
           </picture>
-        </Reveal>
+        </div>
 
-        <Reveal className={styles.text}>
+        <div className={styles.text}>
           {t.about.paragraphs.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
-        </Reveal>
+        </div>
 
         <dl className={styles.highlights}>
           {t.about.highlights.map(({ value, label }) => (
-            <Reveal key={label} className={styles.highlight} delay={0.1}>
+            <div key={label} className={styles.highlight}>
               <dt className={styles.label}>{label}</dt>
               <dd className={styles.value}>{value}</dd>
-            </Reveal>
+            </div>
           ))}
         </dl>
       </div>

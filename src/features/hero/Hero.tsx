@@ -1,9 +1,13 @@
 import { m } from 'motion/react'
 import { useI18n } from '../../core/i18n/useI18n'
 import { PROFILE, RESUME } from '../../data/profile'
+import { getDemoUrl, PROJECTS } from '../../data/projects'
 import { ButtonLink } from '../../shared/components/ButtonLink'
+import { ExternalLink } from '../../shared/components/ExternalLink'
 import { Icon } from '../../shared/components/Icon'
 import styles from './Hero.module.css'
+
+const SITE_HOST = new URL(PROFILE.siteUrl).host
 
 export function Hero() {
   const { t, language } = useI18n()
@@ -11,8 +15,12 @@ export function Hero() {
 
   return (
     <section className={styles.hero} aria-labelledby="hero-title">
-      <div className={styles.backdrop} aria-hidden="true" />
-      <div className={`container ${styles.inner}`}>
+      <m.div
+        className={`container ${styles.inner}`}
+        initial={{ opacity: 0, y: 8 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
+      >
         <div className={styles.copy}>
           <p className={styles.availability}>
             <span className={styles.dot} aria-hidden="true" />
@@ -20,123 +28,57 @@ export function Hero() {
           </p>
 
           <h1 id="hero-title" className={styles.title}>
-            <span className={styles.greeting}>{t.hero.greeting}</span>
             {PROFILE.name}
           </h1>
 
           <p className={styles.role}>
             {t.hero.role} <span className={styles.separator}>·</span>{' '}
-            <span className={styles.stack}>{t.hero.stack}</span>
+            <span className={styles.angular}>Angular</span> &amp;{' '}
+            <span className={styles.react}>React</span>
           </p>
 
           <p className={styles.tagline}>{t.hero.tagline}</p>
 
-          <m.div
-            className={styles.ctas}
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.15 }}
-          >
+          <div className={styles.ctas}>
             <ButtonLink href="#projects">
               {t.hero.ctaProjects}
               <Icon name="arrowRight" size={16} />
-            </ButtonLink>
-            <ButtonLink href="#contact" variant="secondary">
-              {t.hero.ctaContact}
             </ButtonLink>
             <ButtonLink
               href={resume.href}
               download={resume.fileName}
               type="application/pdf"
-              variant="ghost"
+              variant="secondary"
             >
               <Icon name="download" size={16} />
               {t.hero.ctaResume}
               <span className="visually-hidden"> (PDF)</span>
             </ButtonLink>
-          </m.div>
+          </div>
         </div>
 
-        <CodeCard />
-      </div>
+        <div className={styles.index}>
+          <p className={styles.indexHeader}>
+            <span id="hero-demos">{t.hero.demosLabel}</span>
+            <span aria-hidden="true">{SITE_HOST}</span>
+          </p>
+          <ul className={styles.demos} aria-labelledby="hero-demos">
+            {PROJECTS.map((project) => (
+              <li key={project.repo}>
+                <ExternalLink
+                  href={getDemoUrl(project)}
+                  className={styles.demo}
+                  data-category={project.category}
+                >
+                  <span className={styles.demoDot} aria-hidden="true" />
+                  <span className={styles.demoName}>{project.title[language]}</span>
+                  <code className={styles.demoPath}>/{project.repo}/</code>
+                </ExternalLink>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </m.div>
     </section>
-  )
-}
-
-type TokenKind = 'kw' | 'str' | 'type' | 'plain'
-type Token = readonly [TokenKind, string]
-
-/** Tiny pre-tokenized snippet: no syntax-highlighting library needed for one card. */
-const CODE_LINES: readonly (readonly Token[])[] = [
-  [
-    ['kw', 'const'],
-    ['plain', ' dev = {'],
-  ],
-  [
-    ['plain', '  name: '],
-    ['str', "'Bruno Costa'"],
-    ['plain', ','],
-  ],
-  [
-    ['plain', '  role: '],
-    ['str', "'Front-end'"],
-    ['plain', ','],
-  ],
-  [
-    ['plain', '  stack: ['],
-    ['str', "'Angular'"],
-    ['plain', ', '],
-    ['str', "'React'"],
-    ['plain', ', '],
-    ['str', "'TypeScript'"],
-    ['plain', '],'],
-  ],
-  [
-    ['plain', '  cares: ['],
-    ['str', "'a11y'"],
-    ['plain', ', '],
-    ['str', "'tests'"],
-    ['plain', ', '],
-    ['str', "'perf'"],
-    ['plain', '],'],
-  ],
-  [
-    ['plain', '} '],
-    ['kw', 'satisfies'],
-    ['plain', ' '],
-    ['type', 'Developer'],
-  ],
-]
-
-/** Decorative "profile as code" card; hidden from assistive tech (the copy already says it). */
-function CodeCard() {
-  return (
-    <m.div
-      className={styles.codeCard}
-      aria-hidden="true"
-      initial={{ opacity: 0, y: 24, rotate: -1.5 }}
-      animate={{ opacity: 1, y: 0, rotate: 0 }}
-      transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-    >
-      <div className={styles.codeBar}>
-        <span />
-        <span />
-        <span />
-        <code className={styles.codeFile}>bruno.ts</code>
-      </div>
-      <pre className={styles.code}>
-        <code>
-          {CODE_LINES.map((line, lineIndex) => (
-            <span key={lineIndex} className={styles.line}>
-              {line.map(([kind, text], tokenIndex) => (
-                <span key={tokenIndex} className={kind === 'plain' ? undefined : styles[kind]}>
-                  {text}
-                </span>
-              ))}
-            </span>
-          ))}
-        </code>
-      </pre>
-    </m.div>
   )
 }

@@ -1,11 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#dd0031"/>
-      <stop offset="0.55" stop-color="#4338ca"/>
-      <stop offset="1" stop-color="#149eca"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="14" fill="url(#g)"/>
-  <text x="32" y="42" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#fff" letter-spacing="1">BC</text>
+  <rect width="64" height="64" rx="14" fill="#17181c"/>
+  <text x="32" y="41" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="600" fill="#f6f5f1">BC</text>
 </svg>

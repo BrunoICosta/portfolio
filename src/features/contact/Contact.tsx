@@ -4,7 +4,6 @@ import { ExternalLink } from '../../shared/components/ExternalLink'
 import { Icon } from '../../shared/components/Icon'
 import { Section, SectionHeading } from '../../shared/components/Section'
 import { useCopyToClipboard } from '../../shared/hooks/useCopyToClipboard'
-import { Reveal } from '../../shared/motion/Reveal'
 import styles from './Contact.module.css'
 
 export function Contact() {
@@ -15,7 +14,7 @@ export function Contact() {
 
   return (
     <Section id="contact">
-      <Reveal className={styles.panel}>
+      <div className={styles.panel}>
         <SectionHeading
           section="contact"
           label={t.contact.title}
@@ -72,7 +71,7 @@ export function Contact() {
             </a>
           </li>
         </ul>
-      </Reveal>
+      </div>
     </Section>
   )
 }

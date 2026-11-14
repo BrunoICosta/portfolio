@@ -27,8 +27,8 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   transition:
-    background-color var(--duration-base) ease,
-    color var(--duration-base) ease;
+    background-color var(--duration-base) var(--ease-out),
+    color var(--duration-base) var(--ease-out);
 }
 
 img,
@@ -54,9 +54,15 @@ a {
 h1,
 h2,
 h3 {
+  font-weight: 500;
   line-height: var(--leading-tight);
-  letter-spacing: -0.02em;
   text-wrap: balance;
+}
+
+/* Tight tracking only on display sizes. */
+h1,
+h2 {
+  letter-spacing: -0.02em;
 }
 
 p {
@@ -64,7 +70,7 @@ p {
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-focus);
+  outline: 2px solid var(--color-text);
   outline-offset: 3px;
   border-radius: var(--radius-sm);
 }
@@ -116,10 +122,10 @@ p {
   border-radius: var(--radius-md);
   background: var(--color-accent);
   color: var(--color-accent-contrast);
-  font-weight: 600;
+  font-weight: 500;
   text-decoration: none;
   transform: translateY(-200%);
-  transition: transform var(--duration-fast) ease;
+  transition: transform var(--duration-fast) var(--ease-out);
 }
 
 .skip-link:focus-visible {

@@ -5,7 +5,6 @@ import { RESUME } from '../../data/profile'
 import { ButtonLink } from '../../shared/components/ButtonLink'
 import { Icon } from '../../shared/components/Icon'
 import { Section, SectionHeading } from '../../shared/components/Section'
-import { Reveal } from '../../shared/motion/Reveal'
 import styles from './Experience.module.css'
 import { periodParts, positionDuration } from './period'
 
@@ -21,14 +20,12 @@ export function Experience() {
       <ol className={styles.timeline} aria-label={t.experience.timelineLabel}>
         {EXPERIENCES.map((item) => (
           <li key={item.id} className={styles.item} data-current={!item.end}>
-            <Reveal>
-              <TimelineEntry item={item} today={today} />
-            </Reveal>
+            <TimelineEntry item={item} today={today} />
           </li>
         ))}
       </ol>
 
-      <Reveal className={styles.footer}>
+      <div className={styles.footer}>
         <div className={styles.education}>
           <h3 className={styles.educationTitle}>{t.experience.educationTitle}</h3>
           <ul className={styles.credentials}>
@@ -56,7 +53,7 @@ export function Experience() {
           {t.experience.resume}
           <span className="visually-hidden"> (PDF)</span>
         </ButtonLink>
-      </Reveal>
+      </div>
     </Section>
   )
 }

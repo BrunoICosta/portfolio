@@ -13,7 +13,7 @@ interface ProjectScreenshotProps {
 
 /**
  * Screenshots live in each project's repo (docs/screenshot.png) and may not
- * exist yet, so a failed load degrades to a branded placeholder instead of a
+ * exist yet, so a failed load degrades to a plain monogram placeholder instead of a
  * broken image icon.
  */
 export function ProjectScreenshot({ project }: ProjectScreenshotProps) {
@@ -27,7 +27,7 @@ export function ProjectScreenshot({ project }: ProjectScreenshotProps) {
   }, [])
 
   return (
-    <div className={styles.frame} data-state={state} data-category={project.category}>
+    <div className={styles.frame} data-state={state}>
       {state !== 'error' && (
         <img
           ref={imageRef}

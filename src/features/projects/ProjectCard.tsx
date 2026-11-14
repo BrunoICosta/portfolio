@@ -21,7 +21,10 @@ export function ProjectCard({ project }: ProjectCardProps) {
       <ProjectScreenshot project={project} />
       <div className={styles.body}>
         <div className={styles.meta}>
-          <p className={styles.category}>{t.projects.filters[project.category]}</p>
+          <p className={styles.category}>
+            <span className={styles.dot} aria-hidden="true" />
+            {t.projects.filters[project.category]}
+          </p>
           <p className={styles.languages}>
             <span className={styles.flags} aria-hidden="true">
               {project.uiLanguages.map((code) => (
@@ -39,6 +42,10 @@ export function ProjectCard({ project }: ProjectCardProps) {
         <h3 id={titleId} className={styles.title}>
           {title}
         </h3>
+        {/* Signature: the path the live demo is served from (the Demo link says it for AT). */}
+        <p className={styles.path} aria-hidden="true">
+          /{project.repo}/
+        </p>
         <p className={styles.description}>{project.description[language]}</p>
 
         <ul className={styles.tech} aria-label={t.projects.techLabel}>
@@ -56,7 +63,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
           {t.projects.code}
           <span className="visually-hidden">: {title}</span>
         </ExternalLink>
-        <ExternalLink href={getDemoUrl(project)} className={styles.link} data-primary="true">
+        <ExternalLink href={getDemoUrl(project)} className={styles.link}>
           <Icon name="external" size={16} />
           {t.projects.demo}
           <span className="visually-hidden">: {title}</span>

@@ -24,7 +24,7 @@ describe('About', () => {
 
     expect(screen.getByText(/mais de 6 anos de experiência/)).toBeInTheDocument()
     expect(screen.getByText('6+')).toBeInTheDocument()
-    expect(screen.getByText('10 s → 0,6 s')).toBeInTheDocument()
+    expect(screen.getByText('10 s → 600 ms')).toBeInTheDocument()
     expect(screen.getByText('grandes bancos atendidos')).toBeInTheDocument()
   })
 
@@ -35,7 +35,7 @@ describe('About', () => {
     expect(
       screen.getByRole('img', { name: 'Photo of Bruno Vinicius Isaac Costa' }),
     ).toBeInTheDocument()
-    expect(screen.getByText('10 s → 0.6 s')).toBeInTheDocument()
+    expect(screen.getByText('10 s → 600 ms')).toBeInTheDocument()
     expect(screen.getByText('major banks served')).toBeInTheDocument()
   })
 })

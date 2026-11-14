@@ -26,15 +26,13 @@ const ptBR = {
     contact: 'Contato',
   },
   hero: {
-    greeting: 'Olá, eu sou',
     role: 'Desenvolvedor Front-end',
-    stack: 'Angular & React',
     tagline:
       'Construo interfaces rápidas e acessíveis, de painéis complexos em Angular a aplicações React focadas na experiência do usuário.',
     ctaProjects: 'Ver projetos',
-    ctaContact: 'Fale comigo',
     ctaResume: 'Baixar currículo',
     availability: 'Aberto a novas oportunidades',
+    demosLabel: 'Demos ao vivo',
   },
   about: {
     title: 'Sobre mim',
@@ -48,13 +46,13 @@ const ptBR = {
     highlights: [
       { value: '6+', label: 'anos de experiência' },
       { value: '3', label: 'grandes bancos atendidos' },
-      { value: '10 s → 0,6 s', label: 'carregamento de página otimizado' },
+      { value: '10 s → 600 ms', label: 'carregamento de página otimizado' },
     ],
   },
   experience: {
     title: 'Por onde passei',
     intro:
-      'Mais de 6 anos construindo aplicações web para o setor financeiro, de migrações de AngularJS para Angular à liderança técnica de times.',
+      'Mais de 6 anos construindo aplicações web para o setor financeiro, de migrações de AngularJS para Angular à liderança técnica de times',
     timelineLabel: 'Linha do tempo profissional',
     client: 'cliente',
     current: 'Atual',
@@ -64,7 +62,7 @@ const ptBR = {
   },
   skills: {
     title: 'Habilidades',
-    intro: 'Ferramentas e práticas que uso para entregar front-ends de qualidade.',
+    intro: 'Ferramentas e práticas que uso para entregar front-ends de qualidade',
     groups: {
       frameworks: 'Frameworks & linguagem',
       state: 'Estado & reatividade',
@@ -74,8 +72,7 @@ const ptBR = {
   },
   projects: {
     title: 'Projetos',
-    intro:
-      'Uma seleção de projetos open source. Cada um tem código no GitHub e demo ao vivo em portfolio.brunoisaac.dev.',
+    intro: 'Projetos open source, cada um com código no GitHub e demo ao vivo',
     filterLabel: 'Filtrar projetos por tecnologia',
     filters: { all: 'Todos', angular: 'Angular', react: 'React' },
     count: (count: number) => (count === 1 ? '1 projeto' : `${count} projetos`),
@@ -85,15 +82,15 @@ const ptBR = {
     screenshotFallback: 'Prévia indisponível',
     techLabel: 'Tecnologias',
     uiLanguages: (names: string) => `Interface disponível em: ${names}`,
-    empty: 'Nenhum projeto encontrado para este filtro.',
+    empty: 'Nenhum projeto com este filtro',
   },
   contact: {
     title: 'Contato',
-    heading: 'Vamos conversar?',
+    heading: 'Vamos conversar',
     text: 'Estou aberto a oportunidades, projetos e boas conversas sobre front-end. O jeito mais rápido de falar comigo é por e-mail.',
     email: 'E-mail',
     copyEmail: 'Copiar e-mail',
-    copied: 'E-mail copiado!',
+    copied: 'E-mail copiado',
     copyFailed: 'Não foi possível copiar. Use o link acima.',
     github: 'GitHub',
     linkedin: 'LinkedIn',
@@ -101,7 +98,7 @@ const ptBR = {
   },
   footer: {
     rights: (year: number) => `© ${year} Bruno Vinicius Isaac Costa`,
-    builtWith: 'Feito com React, TypeScript e Vite.',
+    builtWith: 'Feito com React, TypeScript e Vite',
     source: 'Código deste site',
     backToTop: 'Voltar ao topo',
   },
@@ -136,15 +133,13 @@ const en: Dictionary = {
     contact: 'Contact',
   },
   hero: {
-    greeting: "Hi, I'm",
     role: 'Front-end Developer',
-    stack: 'Angular & React',
     tagline:
       'I build fast, accessible interfaces, from complex Angular dashboards to React apps focused on user experience.',
     ctaProjects: 'See projects',
-    ctaContact: 'Get in touch',
     ctaResume: 'Download resume',
     availability: 'Open to new opportunities',
+    demosLabel: 'Live demos',
   },
   about: {
     title: 'About me',
@@ -158,13 +153,13 @@ const en: Dictionary = {
     highlights: [
       { value: '6+', label: 'years of experience' },
       { value: '3', label: 'major banks served' },
-      { value: '10 s → 0.6 s', label: 'page load optimized' },
+      { value: '10 s → 600 ms', label: 'page load optimized' },
     ],
   },
   experience: {
     title: "Where I've worked",
     intro:
-      'More than 6 years building web applications for the financial sector, from AngularJS to Angular migrations to leading teams technically.',
+      'More than 6 years building web applications for the financial sector, from AngularJS to Angular migrations to leading teams technically',
     timelineLabel: 'Professional timeline',
     client: 'client',
     current: 'Current',
@@ -174,7 +169,7 @@ const en: Dictionary = {
   },
   skills: {
     title: 'Skills',
-    intro: 'Tools and practices I use to ship quality front-ends.',
+    intro: 'Tools and practices I use to ship quality front-ends',
     groups: {
       frameworks: 'Frameworks & language',
       state: 'State & reactivity',
@@ -184,8 +179,7 @@ const en: Dictionary = {
   },
   projects: {
     title: 'Projects',
-    intro:
-      'A selection of open source projects. Each one has its code on GitHub and a live demo on portfolio.brunoisaac.dev.',
+    intro: 'Open source projects, each with its code on GitHub and a live demo',
     filterLabel: 'Filter projects by technology',
     filters: { all: 'All', angular: 'Angular', react: 'React' },
     count: (count: number) => (count === 1 ? '1 project' : `${count} projects`),
@@ -195,15 +189,15 @@ const en: Dictionary = {
     screenshotFallback: 'Preview unavailable',
     techLabel: 'Technologies',
     uiLanguages: (names: string) => `Interface available in: ${names}`,
-    empty: 'No projects found for this filter.',
+    empty: 'No projects match this filter',
   },
   contact: {
     title: 'Contact',
-    heading: "Let's talk?",
+    heading: "Let's talk",
     text: "I'm open to opportunities, projects and good conversations about front-end. The fastest way to reach me is by email.",
     email: 'Email',
     copyEmail: 'Copy email',
-    copied: 'Email copied!',
+    copied: 'Email copied',
     copyFailed: "Couldn't copy. Please use the link above.",
     github: 'GitHub',
     linkedin: 'LinkedIn',
@@ -211,7 +205,7 @@ const en: Dictionary = {
   },
   footer: {
     rights: (year: number) => `© ${year} Bruno Vinicius Isaac Costa`,
-    builtWith: 'Built with React, TypeScript and Vite.',
+    builtWith: 'Built with React, TypeScript and Vite',
     source: 'Source of this site',
     backToTop: 'Back to top',
   },

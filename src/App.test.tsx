@@ -16,7 +16,7 @@ describe('App', () => {
       'Por onde passei',
       'Habilidades',
       'Projetos',
-      'Vamos conversar?',
+      'Vamos conversar',
     ]) {
       expect(screen.getByRole('heading', { level: 2, name })).toBeInTheDocument()
     }
@@ -30,7 +30,7 @@ describe('App', () => {
     localStorage.setItem(LANGUAGE_STORAGE_KEY, 'en')
     renderWithProviders(<App />)
 
-    for (const name of ['About me', "Where I've worked", 'Skills', 'Projects', "Let's talk?"]) {
+    for (const name of ['About me', "Where I've worked", 'Skills', 'Projects', "Let's talk"]) {
       expect(screen.getByRole('heading', { level: 2, name })).toBeInTheDocument()
     }
     expect(document.documentElement.lang).toBe('en')

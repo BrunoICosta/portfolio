@@ -6,20 +6,20 @@
   min-height: 2.75rem;
   padding: 0 var(--space-5);
   border: 1px solid transparent;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-md);
   font-size: var(--text-sm);
-  font-weight: 600;
+  font-weight: 500;
   text-decoration: none;
   white-space: nowrap;
   transition:
-    background-color var(--duration-fast) ease,
-    border-color var(--duration-fast) ease,
-    color var(--duration-fast) ease,
+    background-color var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out),
     transform var(--duration-fast) var(--ease-out);
 }
 
 .button:active {
-  transform: translateY(1px);
+  transform: scale(0.98);
 }
 
 .button[data-size='sm'] {
@@ -45,15 +45,5 @@
 
 .button[data-variant='secondary']:hover {
   border-color: var(--color-text-subtle);
-  background: var(--color-surface);
-}
-
-.button[data-variant='ghost'] {
-  padding-inline: var(--space-3);
-  color: var(--color-text-muted);
-}
-
-.button[data-variant='ghost']:hover {
-  color: var(--color-text);
   background: var(--color-surface);
 }

@@ -3,7 +3,7 @@ import styles from './ButtonLink.module.css'
 
 interface ButtonLinkProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
   href: string
-  variant?: 'primary' | 'secondary' | 'ghost'
+  variant?: 'primary' | 'secondary'
   size?: 'md' | 'sm'
   children: ReactNode
 }

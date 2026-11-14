@@ -9,7 +9,6 @@
   border: 1px solid var(--color-border);
   border-radius: calc(var(--radius-lg) + var(--space-2));
   background: var(--color-bg-elevated);
-  box-shadow: var(--shadow-md);
 }
 
 .photo {
@@ -33,27 +32,25 @@
   color: var(--color-text);
 }
 
+/* One inline stat row on a hairline, no boxes. */
 .highlights {
   display: grid;
-  gap: var(--space-3);
-  align-content: start;
+  gap: var(--space-5);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-border);
 }
 
 .highlight {
   display: flex;
   flex-direction: column-reverse;
-  gap: var(--space-1);
-  padding: var(--space-5);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  background: var(--color-bg-elevated);
-  box-shadow: var(--shadow-sm);
+  gap: var(--space-2);
 }
 
 .value {
-  font-size: var(--text-2xl);
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  font-size: 2rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
   line-height: 1;
 }
 
