@@ -28,7 +28,7 @@ const ptBR = {
   hero: {
     role: 'Desenvolvedor Front-end',
     tagline:
-      'Construo interfaces rápidas e acessíveis, de painéis complexos em Angular a aplicações React focadas na experiência do usuário.',
+      'Front-end para Banco do Brasil, Bradesco e Safra desde 2020, com Angular no trabalho e React nos projetos pessoais',
     ctaProjects: 'Ver projetos',
     ctaResume: 'Baixar currículo',
     availability: 'Aberto a novas oportunidades',
@@ -40,7 +40,7 @@ const ptBR = {
     paragraphs: [
       'Sou desenvolvedor front-end com mais de 6 anos de experiência, a maior parte no setor financeiro, em projetos para Banco do Brasil, Bradesco e Banco Safra pelas consultorias Capgemini, Everis/NTT DATA e ACT Digital.',
       'Hoje sou referência técnica em diversos sistemas no Banco Safra, conduzindo o time com code review, documentação e apoio a desenvolvedores júnior, pleno e sênior. Domino Angular do AngularJS às versões modernas, com standalone components e signals, e uso React e Next.js nos meus projetos, sempre com TypeScript.',
-      'No dia a dia me preocupo com arquitetura de componentes, performance (já reduzi o carregamento de páginas de 10 s para 600 ms), testes automatizados e acessibilidade. Acredito que um bom front-end é aquele que ninguém precisa notar, porque tudo funciona como deveria.',
+      'No dia a dia me preocupo com arquitetura de componentes, performance (já reduzi o carregamento de páginas de 10 s para 600 ms), testes automatizados e acessibilidade.',
       'Este portfólio reúne projetos que construí para demonstrar essas práticas, todos com código aberto, testes, CI e demo publicada.',
     ],
     highlights: [
@@ -62,7 +62,7 @@ const ptBR = {
   },
   skills: {
     title: 'Habilidades',
-    intro: 'Ferramentas e práticas que uso para entregar front-ends de qualidade',
+    intro: 'Ferramentas e práticas que uso no dia a dia',
     groups: {
       frameworks: 'Frameworks & linguagem',
       state: 'Estado & reatividade',
@@ -135,7 +135,7 @@ const en: Dictionary = {
   hero: {
     role: 'Front-end Developer',
     tagline:
-      'I build fast, accessible interfaces, from complex Angular dashboards to React apps focused on user experience.',
+      'Front-end for Banco do Brasil, Bradesco and Safra since 2020, Angular at work and React in my own projects',
     ctaProjects: 'See projects',
     ctaResume: 'Download resume',
     availability: 'Open to new opportunities',
@@ -146,8 +146,8 @@ const en: Dictionary = {
     photoAlt: 'Photo of Bruno Vinicius Isaac Costa',
     paragraphs: [
       'I am a front-end developer with more than 6 years of experience, mostly in the financial sector, working on projects for Banco do Brasil, Bradesco and Banco Safra through the consultancies Capgemini, Everis/NTT DATA and ACT Digital.',
-      'Today I am a technical reference for several systems at Banco Safra, guiding the team through code review, documentation and support for junior, mid-level and senior developers. I master Angular from AngularJS to the modern versions, with standalone components and signals, and I use React and Next.js in my own projects, always with TypeScript.',
-      'Day to day I care about component architecture, performance (I have cut page load times from 10 s to 600 ms), automated tests and accessibility. I believe good front-end is the kind nobody has to notice, because everything works the way it should.',
+      'Today I am a technical reference for several systems at Banco Safra, guiding the team through code review, documentation and support for junior, mid-level and senior developers. I have worked with Angular from AngularJS to the modern versions, with standalone components and signals, and I use React and Next.js in my own projects, always with TypeScript.',
+      'Day to day I care about component architecture, performance (I have cut page load times from 10 s to 600 ms), automated tests and accessibility.',
       'This portfolio gathers projects I built to showcase those practices, all of them open source, tested, with CI and a live demo.',
     ],
     highlights: [
@@ -159,7 +159,7 @@ const en: Dictionary = {
   experience: {
     title: "Where I've worked",
     intro:
-      'More than 6 years building web applications for the financial sector, from AngularJS to Angular migrations to leading teams technically',
+      'More than 6 years building web applications for the financial sector, from AngularJS to Angular migrations to technical leadership',
     timelineLabel: 'Professional timeline',
     client: 'client',
     current: 'Current',
@@ -169,7 +169,7 @@ const en: Dictionary = {
   },
   skills: {
     title: 'Skills',
-    intro: 'Tools and practices I use to ship quality front-ends',
+    intro: 'Tools and practices I use day to day',
     groups: {
       frameworks: 'Frameworks & language',
       state: 'State & reactivity',
