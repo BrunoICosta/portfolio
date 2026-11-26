@@ -19,6 +19,30 @@ const BILINGUAL: readonly Language[] = ['pt-BR', 'en']
 
 export const PROJECTS: readonly Project[] = [
   {
+    repo: 'angular-nx-enterprise',
+    title: { 'pt-BR': 'Nimbus Bank (monorepo Nx)', en: 'Nimbus Bank (Nx monorepo)' },
+    category: 'angular',
+    description: {
+      'pt-BR':
+        'App bancário em um monorepo Nx com 12 bibliotecas por escopo e tipo, fronteiras de módulo verificadas no lint e no CI, portas e adaptadores e dinheiro em centavos.',
+      en: 'Banking app in an Nx monorepo with 12 libraries by scope and type, module boundaries checked by lint and CI, ports and adapters and money in integer cents.',
+    },
+    uiLanguages: BILINGUAL,
+    tech: ['Angular 22', 'Nx', 'Module Boundaries', 'Vitest'],
+  },
+  {
+    repo: 'angular-microfrontends',
+    title: { 'pt-BR': 'Plataforma de Micro-frontends', en: 'Micro-frontends Platform' },
+    category: 'angular',
+    description: {
+      'pt-BR':
+        'Shell que carrega em tempo de execução três apps Angular independentes (catálogo, pedidos e análises) com Native Federation, contrato de eventos tipado e acesso por perfil.',
+      en: 'A shell that loads three independent Angular apps (catalog, orders and analytics) at runtime with Native Federation, a typed event contract and role-based access.',
+    },
+    uiLanguages: BILINGUAL,
+    tech: ['Angular 22', 'Native Federation', 'Signals', 'Vitest'],
+  },
+  {
     repo: 'angular-tv-explorer',
     title: { 'pt-BR': 'Explorador de Séries', en: 'TV Explorer' },
     category: 'angular',

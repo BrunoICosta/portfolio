@@ -24,6 +24,12 @@
     "build": "npm run build:cf",
     "out": "dist/angular-ecommerce-admin/browser"
   },
+  { "repo": "angular-microfrontends", "build": "npm run build:cf", "out": "dist/site" },
+  {
+    "repo": "angular-nx-enterprise",
+    "build": "npm run build:cf",
+    "out": "dist/apps/web/browser"
+  },
   { "repo": "react-recipe-finder", "build": "npm run build:cf", "out": "dist" },
   { "repo": "react-weather-dashboard", "build": "npm run build:cf", "out": "dist" },
   { "repo": "react-habit-tracker", "build": "npm run build:cf", "out": "dist" },

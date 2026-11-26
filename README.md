@@ -6,7 +6,7 @@ Site pessoal de **Bruno Vinicius Isaac Costa**, desenvolvedor front-end (Angular
 única, rápida e acessível que apresenta quem sou, minhas habilidades e uma vitrine filtrável dos meus
 projetos open source, cada um com link para o código e para a demo ao vivo. Feito com React 19,
 TypeScript e Vite, sem framework de CSS e com animações discretas. Este repositório também é o
-**agregador de deploy**: publica o portfólio e os 11 apps em um único Worker da Cloudflare.
+**agregador de deploy**: publica o portfólio e os 13 apps em um único Worker da Cloudflare.
 
 **Demo ao vivo:** https://portfolio.brunoisaac.dev/
 

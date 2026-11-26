@@ -5,7 +5,7 @@
 Personal site of **Bruno Vinicius Isaac Costa**, front-end developer (Angular & React). A fast,
 accessible single page with an about section, skills and a filterable showcase of my open source
 projects, each one linking to its source code and its live demo. This repository is also the
-**deployment aggregator**: it publishes the portfolio and all 11 apps in a single Cloudflare Worker.
+**deployment aggregator**: it publishes the portfolio and all 13 apps in a single Cloudflare Worker.
 
 **Live demo:** https://portfolio.brunoisaac.dev/
 

@@ -15,9 +15,9 @@ describe('ProjectsSection', () => {
   it('shows every project by default', () => {
     renderWithProviders(<ProjectsSection />)
 
-    expect(cardTitles()).toHaveLength(11)
+    expect(cardTitles()).toHaveLength(13)
     expect(screen.getByRole('button', { name: /Todos/ })).toHaveAttribute('aria-pressed', 'true')
-    expect(screen.getByRole('status')).toHaveTextContent('11 projetos')
+    expect(screen.getByRole('status')).toHaveTextContent('13 projetos')
   })
 
   it('filters by technology and announces the new count', async () => {
@@ -26,11 +26,11 @@ describe('ProjectsSection', () => {
 
     await user.click(screen.getByRole('button', { name: /Angular/ }))
 
-    expect(cardTitles()).toHaveLength(5)
+    expect(cardTitles()).toHaveLength(7)
     expect(cardTitles()).toContain('Quadro Kanban')
     expect(cardTitles()).not.toContain('Receitário')
     expect(screen.getByRole('button', { name: /Angular/ })).toHaveAttribute('aria-pressed', 'true')
-    expect(screen.getByRole('status')).toHaveTextContent('5 projetos')
+    expect(screen.getByRole('status')).toHaveTextContent('7 projetos')
 
     await user.click(screen.getByRole('button', { name: /React/ }))
 

@@ -30,6 +30,6 @@ describe('countByFilter', () => {
   })
 
   it('matches the real portfolio data', () => {
-    expect(countByFilter(PROJECTS)).toEqual({ all: 11, angular: 5, react: 6 })
+    expect(countByFilter(PROJECTS)).toEqual({ all: 13, angular: 7, react: 6 })
   })
 })

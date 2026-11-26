@@ -112,8 +112,8 @@ describe('resolveMiss', () => {
 })
 
 describe('apps.json', () => {
-  it('lists the 11 apps with a build command and an output dir', () => {
-    expect(apps).toHaveLength(11)
+  it('lists the 13 apps with a build command and an output dir', () => {
+    expect(apps).toHaveLength(13)
     for (const app of apps) {
       expect(app.repo).toMatch(/^[a-z0-9-]+$/)
       expect(app.build).toBe('npm run build:cf')
